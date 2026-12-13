@@ -1,0 +1,4 @@
+interface:
+  display_name: "DesignDNA · 个人审美库"
+  short_description: "收藏网站设计，按需组合配色、排版与组件，在不同前端项目中复用"
+  default_prompt: "用 $design-dna 从我的审美库中推荐三套适合当前页面的风格。"

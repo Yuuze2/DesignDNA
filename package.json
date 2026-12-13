@@ -1,0 +1,26 @@
+{
+  "name": "design-dna",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/dna.mjs init && next build --webpack",
+    "start": "node scripts/dna.mjs init && next start --hostname 127.0.0.1 --port 4377",
+    "dev": "node scripts/dna.mjs init && next dev --hostname 127.0.0.1 --port 4377",
+    "dna": "node scripts/dna.mjs",
+    "test": "node scripts/test.mjs",
+    "gallery:init": "node scripts/dna.mjs init"
+  },
+  "dependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "ipaddr.js": "^2.5.0",
+    "lucide-react": "^1.91.0",
+    "next": "^16.5.1",
+    "playwright": "1.62.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3"
+  }
+}
